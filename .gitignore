@@ -1,0 +1,26 @@
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+.aws/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.pytest_cache/
+
+# Uploaded files and generated data
+uploads/
+*.mp3
+*.m4a
+*.wav
+*.pdf
+*.jsonl
+
+# macOS
+.DS_Store
+
+# Logs and temporary files
+*.log
